@@ -1,0 +1,5 @@
+{
+  "name": "Tariq al-Arabiyya",
+  "description": "Quran və ərəb dili öyrənmə platforması. Əlifba, təcvid və Quran oxu modulları ilə tam təhsil dövrü.",
+  "requestFramePermissions": ["microphone"]
+}

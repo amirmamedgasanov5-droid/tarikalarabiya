@@ -1,0 +1,44 @@
+{
+  "common": {
+    "appName": "Tariq al-Arabiyya",
+    "dashboard": "Dashboard",
+    "alphabet": "Alphabet",
+    "tajweed": "Tajweed World",
+    "quran": "Quran Reader",
+    "settings": "Settings",
+    "progress": "Progress",
+    "welcome": "Welcome!",
+    "search": "Search...",
+    "language": "Language",
+    "theme": "Theme",
+    "fontSize": "Font Size"
+  },
+  "alphabet": {
+    "title": "Arabic Alphabet",
+    "description": "Learn the articulation points and writing forms of letters.",
+    "makhraj": "Makhraj",
+    "isolated": "Isolated",
+    "initial": "Initial",
+    "medial": "Medial",
+    "final": "Final"
+  },
+  "tajweed": {
+    "title": "Tajweed Rules",
+    "description": "Master the rules of Tajweed for correct Quran recitation.",
+    "rules": {
+      "madd": "Madd",
+      "idgham": "Idgham",
+      "ikhfa": "Ikhfa",
+      "izhar": "Izhar",
+      "qalb": "Qalb",
+      "qalqala": "Qalqalah"
+    }
+  },
+  "quran": {
+    "title": "Holy Quran",
+    "surah": "Surah",
+    "ayah": "Ayah",
+    "reciter": "Reciter",
+    "bookmarks": "Bookmarks"
+  }
+}

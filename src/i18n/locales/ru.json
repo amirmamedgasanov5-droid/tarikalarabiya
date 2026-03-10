@@ -1,0 +1,44 @@
+{
+  "common": {
+    "appName": "Tariq al-Arabiyya",
+    "dashboard": "Панель",
+    "alphabet": "Алфавит",
+    "tajweed": "Мир Таджвида",
+    "quran": "Чтение Корана",
+    "settings": "Настройки",
+    "progress": "Прогресс",
+    "welcome": "Добро пожаловать!",
+    "search": "Поиск...",
+    "language": "Язык",
+    "theme": "Тема",
+    "fontSize": "Размер шрифта"
+  },
+  "alphabet": {
+    "title": "Арабский Алфавит",
+    "description": "Изучайте произношение и формы написания букв.",
+    "makhraj": "Махрадж",
+    "isolated": "Обособленно",
+    "initial": "В начале",
+    "medial": "В середине",
+    "final": "В конце"
+  },
+  "tajweed": {
+    "title": "Правила Таджвида",
+    "description": "Освойте правила таджвида для правильного чтения Корана.",
+    "rules": {
+      "madd": "Мадд",
+      "idgham": "Идгам",
+      "ikhfa": "Ихфа",
+      "izhar": "Изхар",
+      "qalb": "Кальб",
+      "qalqala": "Калькаля"
+    }
+  },
+  "quran": {
+    "title": "Священный Коран",
+    "surah": "Сура",
+    "ayah": "Аят",
+    "reciter": "Чтец",
+    "bookmarks": "Закладки"
+  }
+}

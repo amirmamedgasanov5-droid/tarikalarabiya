@@ -1,0 +1,44 @@
+{
+  "common": {
+    "appName": "Tariq al-Arabiyya",
+    "dashboard": "Panel",
+    "alphabet": "Əlifba",
+    "tajweed": "Təcvid Dünyası",
+    "quran": "Quran Reader",
+    "settings": "Ayarlar",
+    "progress": "Tərəqqi",
+    "welcome": "Xoş gəlmisiniz!",
+    "search": "Axtar...",
+    "language": "Dil",
+    "theme": "Mövzu",
+    "fontSize": "Şrift ölçüsü"
+  },
+  "alphabet": {
+    "title": "Ərəb Əlifbası",
+    "description": "Hərflərin məxrəclərini və yazılış formalarını öyrənin.",
+    "makhraj": "Məxrəc",
+    "isolated": "Tək",
+    "initial": "Başlanğıc",
+    "medial": "Orta",
+    "final": "Son"
+  },
+  "tajweed": {
+    "title": "Təcvid Qaydaları",
+    "description": "Quranı düzgün oxumaq üçün təcvid qaydalarını mənimsəyin.",
+    "rules": {
+      "madd": "Mədd",
+      "idgham": "İdğam",
+      "ikhfa": "İxfə",
+      "izhar": "İzhar",
+      "qalb": "Qəlb",
+      "qalqala": "Qəlqələ"
+    }
+  },
+  "quran": {
+    "title": "Müqəddəs Quran",
+    "surah": "Surə",
+    "ayah": "Ayə",
+    "reciter": "Qari",
+    "bookmarks": "Əlfəcinlər"
+  }
+}
